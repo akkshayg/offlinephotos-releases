@@ -13,7 +13,7 @@ Official Apple-signed and notarized release binaries for **[OfflinePhotos](https
 - **Code Signing:** Signed with Apple Developer ID and notarized by Apple Gatekeeper
 - **SHA-256 (`OfflinePhotos-1.0.0-arm64.dmg`):**
   ```text
-  abd9eb171794cd40380b8d19586339293ee760c1ffbcc5e74deafc9eb17deb6e
+  961b101d1754ee3a2adcb1da178c32691d0a197d32cbc7c36ca7aa068b7af910
   ```
 
 ## Links
